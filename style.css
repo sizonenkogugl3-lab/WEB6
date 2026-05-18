@@ -1,0 +1,247 @@
+/* style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Arial', 'Times New Roman', sans-serif;
+    background: #d9d9d9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* внешняя тёмная рамка */
+.frame {
+    background: #2b2b2b;
+    padding: 18px 20px 20px 20px;
+    border-radius: 0px;
+    box-shadow: none;
+    border: 1px solid #3a3a3a;
+}
+
+/* белая карточка формы */
+.form-card {
+    background: white;
+    padding: 28px 32px 35px 32px;
+    width: 620px;
+    border: 2px solid #000000;
+    box-shadow: none;
+    border-radius: 0px;
+}
+
+/* Вариант 11 - правый верхний угол */
+.variant {
+    text-align: right;
+    font-size: 15px;
+    font-weight: normal;
+    color: #2c2c2c;
+    margin-bottom: 8px;
+    font-family: inherit;
+    letter-spacing: 0.3px;
+}
+
+/* Заголовок */
+h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+    border-bottom: 2px solid #aaaaaa;
+    padding-bottom: 12px;
+    margin-bottom: 28px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    letter-spacing: -0.2px;
+}
+
+/* Каждая строка формы */
+.row {
+    display: flex;
+    margin-bottom: 18px;
+    align-items: flex-start;
+}
+
+/* Левая подпись */
+.label {
+    width: 180px;
+    font-weight: 600;
+    color: #1f1f1f;
+    padding-top: 6px;
+    font-size: 14.5px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Правая колонка с полями */
+.field {
+    flex: 1;
+}
+
+/* Стили для полей ввода */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 7px 10px;
+    border: 1px solid #8c8c8c;
+    background: white;
+    border-radius: 2px;
+    font-size: 14px;
+    font-family: 'Segoe UI', monospace, sans-serif;
+    transition: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2d5a9c;
+    background-color: #fefef7;
+}
+
+/* Убираем стрелки у number */
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Радио-кнопки и чекбоксы */
+.radio-label,
+.checkbox-label {
+    display: inline-block;
+    margin-right: 28px;
+    font-weight: normal;
+    font-size: 14px;
+    cursor: pointer;
+    color: #101010;
+}
+
+.radio-label input,
+.checkbox-label input {
+    margin-right: 6px;
+    transform: scale(1);
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.field .radio-label:first-child,
+.field .checkbox-label:first-child {
+    margin-left: 0;
+}
+
+/* Текстовое поле */
+textarea {
+    resize: vertical;
+    min-height: 65px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.4;
+}
+
+/* Блок примера "15 + 27 = ?" */
+.example-box {
+    background: #f2f2f2;
+    border: 1px solid #b0b0b0;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    text-align: left;
+    font-family: 'Courier New', monospace;
+}
+
+.example-text {
+    font-size: 17px;
+    font-weight: 600;
+    color: #111;
+    letter-spacing: 0.5px;
+}
+
+.example-input {
+    width: 100%;
+    margin-top: 5px;
+}
+
+/* Кнопки */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 32px;
+    padding-top: 8px;
+}
+
+button {
+    flex: 1;
+    padding: 9px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #4a4a4a;
+    border-radius: 0px;
+    cursor: pointer;
+    background-color: #e6e6e6;
+    transition: 0.1s linear;
+    font-family: inherit;
+    text-transform: none;
+}
+
+/* Красная кнопка "Отменить ввод" */
+.cancel-btn {
+    background-color: #e34f3a;
+    color: white;
+    border-color: #a03322;
+}
+
+.cancel-btn:hover {
+    background-color: #c63d28;
+}
+
+/* Зеленая кнопка "Данные подтверждаю" */
+.submit-btn {
+    background-color: #2d9c5c;
+    color: white;
+    border-color: #1e6b40;
+}
+
+.submit-btn:hover {
+    background-color: #238351;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Выпадающий список */
+select {
+    background-color: white;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+/* Адаптивность для маленьких экранов */
+@media (max-width: 680px) {
+    .form-card {
+        width: 100%;
+        padding: 20px;
+    }
+    .row {
+        flex-direction: column;
+    }
+    .label {
+        width: 100%;
+        margin-bottom: 6px;
+        padding-top: 0;
+    }
+    .buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .radio-label, .checkbox-label {
+        margin-right: 20px;
+    }
+}

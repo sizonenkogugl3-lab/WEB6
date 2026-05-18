@@ -1,0 +1,119 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма регистрации пользователя</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="frame">
+        <div class="form-card">
+            <div class="variant">Вариант 11</div>
+            <h1>Форма регистрации пользователя</h1>
+
+            <form>
+                <!-- Ваше имя -->
+                <div class="row">
+                    <div class="label">Ваше имя:</div>
+                    <div class="field">
+                        <input type="text" name="username">
+                    </div>
+                </div>
+
+                <!-- Пароль -->
+                <div class="row">
+                    <div class="label">Пароль:</div>
+                    <div class="field">
+                        <input type="password" name="password">
+                    </div>
+                </div>
+
+                <!-- Возраст -->
+                <div class="row">
+                    <div class="label">Возраст:</div>
+                    <div class="field">
+                        <input type="number" name="age">
+                    </div>
+                </div>
+
+                <!-- Пол -->
+                <div class="row">
+                    <div class="label">Пол:</div>
+                    <div class="field">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="male"> Мужской
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="female"> Женский
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Ваши увлечения -->
+                <div class="row">
+                    <div class="label">Ваши увлечения:</div>
+                    <div class="field">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hobby_music" value="music"> Музыка
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hobby_video" value="video"> Видео
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="hobby_drawing" value="drawing"> Рисование
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Ваша страна -->
+                <div class="row">
+                    <div class="label">Ваша страна:</div>
+                    <div class="field">
+                        <select name="country">
+                            <option value="" disabled selected>Выберите страну</option>
+                            <option value="russia">Россия</option>
+                            <option value="belarus">Беларусь</option>
+                            <option value="kazakhstan">Казахстан</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Ваш город -->
+                <div class="row">
+                    <div class="label">Ваш город:</div>
+                    <div class="field">
+                        <input type="text" name="city">
+                    </div>
+                </div>
+
+                <!-- Кратко о себе -->
+                <div class="row">
+                    <div class="label">Кратко о себе:</div>
+                    <div class="field">
+                        <textarea rows="3" name="about" placeholder="краткая информация о ваших увлечениях"></textarea>
+                    </div>
+                </div>
+
+                <!-- Решите пример -->
+                <div class="row">
+                    <div class="label">Решите пример, запишите результат в поле ниже:</div>
+                    <div class="field">
+                        <div class="example-box">
+                            <span class="example-text">15 + 27 = ?</span>
+                        </div>
+                        <input type="text" name="captcha_result" placeholder="Введите ответ" class="example-input">
+                    </div>
+                </div>
+
+                <!-- Кнопки -->
+                <div class="buttons">
+                    <button type="reset" class="cancel-btn">Отменить ввод</button>
+                    <button type="submit" class="submit-btn">Данные подтверждаю</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

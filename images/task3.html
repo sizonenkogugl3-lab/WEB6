@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <a href="index.html">← Назад</a>
+        
+        <h1>Задание 3: Разбивка текста</h1>
+        
+        <textarea id="userText" rows="5" cols="50" placeholder="Введите текст с точками. Например: Привет. Как дела? Хорошо."></textarea>
+        <br>
+        <button onclick="transformText()">Преобразовать</button>
+        
+        <h3>Результат:</h3>
+        <div id="output"></div>
+
+        <script>
+            function transformText() {
+                // Берём текст из текстового поля
+                let text = document.getElementById("userText").value;
+                
+                // Проверяем, не пустое ли поле
+                if (text == "") {
+                    alert("Введите текст!");
+                    return;
+                }
+                
+                // Разбиваем текст по точкам
+                let sentences = text.split(".");
+                
+                // Начинаем собирать результат
+                let result = "";
+                
+                // Проходим по всем предложениям
+                for (let i = 0; i < sentences.length; i++) {
+                    let sentence = sentences[i].trim(); // убираем лишние пробелы
+                    
+                    if (sentence != "") {  // если предложение не пустое
+                        result = result + "<br>" + sentence + ".";
+                    }
+                }
+                
+                // Убираем первый <br> в начале
+                if (result.startsWith("<br>")) {
+                    result = result.substring(4);
+                }
+                
+                // Показываем результат
+                document.getElementById("output").innerHTML = result;
+            }
+        </script>
+    </div>
+</body>
+</html>
